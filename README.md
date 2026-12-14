@@ -50,3 +50,32 @@ Study session focused on reinforcing user input through a Mad Libs game, working
 
 - Revisit and complete the right triangle hypotenuse exercise using `math.sqrt()`.
 - Practice `if` / `elif` / `else` exercises and add input validation checks to earlier math scripts.
+
+- # Python — Day 3: Conditionals Practice, Logical Operators, Conditional Expressions & String Methods
+
+Study session focused on consolidating `if`/`elif`/`else` logic through hands-on conversion and validation exercises, introducing logical operators (`and`, `or`, `not`), conditional expressions, and core string methods.
+
+## Topics Covered
+
+- **Conditional Control Flow (`if` / `elif` / `else` & `pass`):** Structuring multi-branch decision blocks, using `pass` as a placeholder while outlining control flow, and ordering validation rules properly.
+- **Logical Operators (`and`, `or`, `not`):** Combining and inverting boolean conditions for compound checks.
+- **Conditional Expressions (Ternary Operator):** Writing compact single-line `value_if_true if condition else value_if_false` expressions for simple assignments.
+- **String Methods & Built-in Helpers:** Working with `len()`, `.find()`, `.isalpha()`, `.upper()`, `.lower()`, `.strip()`, and `.replace()` to inspect and standardize text input.
+
+## Practice & Exercises
+
+- **Arithmetic Calculator:** Built an interactive calculator supporting `+`, `-`, `*`, and `/` with `if`/`elif`/`else`, using `round(..., 3)` to keep division output readable.
+- **Weight Converter:** Created a unit converter between kilograms (`kg`) and pounds (`lb`) using conversion factors and `round(..., 1)`.
+- **Temperature Converter (Expanded):** Built a temperature converter supporting Celsius (`C`), Fahrenheit (`F`), and extended the base exercise to include Kelvin (`K`), using Celsius as an intermediate conversion step.
+- **Username Input Validator:** Implemented input validation checks enforcing a 12-character maximum (`len()`), no spaces (`.find(" ") == -1`), and alphabetic-only characters (`.isalpha()`).
+
+## Key Takeaways
+
+- Using `pass` to draft the full `if`/`elif`/`else` skeleton before filling in formulas keeps multi-branch logic organized and easier to debug.
+- Expanding exercises beyond the prompt (such as adding Kelvin to the temperature converter) reinforces formula reuse and exposes edge cases early.
+- String methods like `.find()`, `.isalpha()`, `.strip()`, and `.lower()` form the foundation for cleaning and validating raw text data.
+
+## Next Steps
+
+- Revisit and complete the right triangle hypotenuse exercise using the Pythagorean theorem and `math.sqrt()`.
+- Continue practicing string indexing/slicing, format specifiers, and loops.
